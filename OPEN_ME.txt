@@ -1,0 +1,4 @@
+1. Extract this ZIP.
+2. Open SwingLab.html in Chrome or Edge.
+3. Scroll to 20 example swings, click Load this swing, then Analyze movement.
+Internet is needed to load the AI model.
